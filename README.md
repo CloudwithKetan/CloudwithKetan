@@ -34,8 +34,8 @@ My expertise lies in bridging the gap between **Development** and **Operations**
 - 🎓 **Certified:** DevOps Professional
 - 💼 **Status:** Currently Working
 - 📧 **Email:** ketandhadve95@gmail.com
-<!-- - 🌐 **Portfolio Site:** [cloudwithketan.github.io](https://cloudwithketan.github.io) -->
 - 🌐 **GitHub:** [CloudwithKetan](https://github.com/CloudwithKetan)
+<!-- - 🌐 **Portfolio Site:** [cloudwithketan.github.io](https://cloudwithketan.github.io) -->
 ---
 
 ## 🧰 Tech Arsenal
